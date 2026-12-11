@@ -1,7 +1,7 @@
 # Railway Obstacle Detection: Leakage Audit, YOLO / Faster R-CNN Comparison and Rail-Corridor Distance Estimation
 
 Code for the paper **"Railway Obstacle Detection with YOLO, Faster R-CNN and Rail-Corridor Distance Estimation"**
-by Ekram Mokhtar and Hamzah Luqman (King Fahd University of Petroleum and Minerals, KFUPM, Saudi Arabia).
+by Ekram Mokhtar (King Fahd University of Petroleum and Minerals, KFUPM, Saudi Arabia).
 
 The work has three parts:
 
